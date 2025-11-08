@@ -1,0 +1,39 @@
+# .gitignore
+
+# Python/Environment Files
+#########################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# Jupyter/Data Science
+######################
+.ipynb_checkpoints
+data/ # Uncomment if you're keeping large data files locally and don't want to commit them
+
+# IDE/Editor Files
+##################
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Operating System Files
+########################
+.DS_Store # Mac
+Thumbs.db # Windows
+
+# Build/Docker Artifacts
+########################
+dist/
+build/
+*.egg-info/
+.dockerignore
+!Dockerfile # We need to keep Dockerfile
+

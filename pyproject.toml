@@ -1,0 +1,18 @@
+[project]
+name = "crypto_frontend"
+version = "0.1.0"
+description = "This repository houses the Streamlit-based frontend application for the broader XRP Analysis project. Its primary purpose is to take the trained XRP prediction model and deploy it into production, allowing users to interact with the analysis and model predictions through a modern, user-friendly web interface."
+authors = [
+   { name = "Shashikanth Senthil Kumar" },
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit (==1.36.0)",
+    "pandas (==2.2.2)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
